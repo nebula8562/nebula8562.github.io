@@ -1,0 +1,937 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>twink17说uncle_青年创作者视频社区_原创短片与访谈平台</title>
+<meta name="description" content="twink17说uncle官方网站，聚焦青年创作者与真实生活表达的视频品牌平台，提供原创短片、人物访谈、创作幕后与社区互动内容。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1a2b'/%3E%3Cpath d='M24 20l22 12-22 12z' fill='%2336e0b0'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0f1a2b;
+  --ink-2:#1b2b42;
+  --bg:#0b1220;
+  --panel:#111d30;
+  --panel-2:#16243a;
+  --line:rgba(120,160,200,.18);
+  --text:#e8eef7;
+  --muted:#93a7c0;
+  --glow:#36e0b0;
+  --glow-2:#4aa8ff;
+  --warn:#ffd166;
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:132px}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  line-height:1.7;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3,h4{line-height:1.25;margin:0}
+h2{font-size:clamp(22px,2.6vw,32px);letter-spacing:.5px}
+h3{font-size:clamp(17px,1.6vw,20px)}
+p{margin:0}
+.section{padding:64px 0;border-top:1px solid var(--line)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:28px;flex-wrap:wrap}
+.sec-head .sub{color:var(--muted);font-size:14px;max-width:520px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:2px;color:var(--glow);text-transform:uppercase}
+.kicker::before{content:"";width:22px;height:2px;background:var(--glow);display:inline-block}
+.tag{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;background:rgba(54,224,176,.1);color:var(--glow);border:1px solid rgba(54,224,176,.28);white-space:nowrap}
+.tag.blue{background:rgba(74,168,255,.1);color:#8cc4ff;border-color:rgba(74,168,255,.3)}
+.tag.warn{background:rgba(255,209,102,.1);color:var(--warn);border-color:rgba(255,209,102,.3)}
+/* 吸顶公告 + 页头 */
+.sticky-shell{position:sticky;top:0;z-index:60;backdrop-filter:blur(14px);background:rgba(9,16,28,.88);border-bottom:1px solid var(--line)}
+.notice{display:flex;align-items:center;gap:12px;padding:9px 0;font-size:13.5px;color:#cfe0f2;overflow:hidden}
+.notice .dot{width:7px;height:7px;border-radius:50%;background:var(--glow);box-shadow:0 0 10px var(--glow);flex:none}
+.notice marquee-like{display:flex;gap:34px;animation:slide 26s linear infinite;white-space:nowrap;will-change:transform}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.notice .track{display:flex;gap:40px;white-space:nowrap;animation:slide 30s linear infinite}
+.notice b{color:var(--warn);font-weight:600}
+header.main{display:flex;align-items:center;gap:22px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand .mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--glow),var(--glow-2));display:grid;place-items:center;color:#06121f;font-weight:800;font-size:17px}
+.brand .name{font-weight:700;font-size:17px;letter-spacing:.4px}
+.brand .name small{display:block;font-size:10.5px;color:var(--muted);letter-spacing:1.6px;font-weight:500}
+nav.menu{display:flex;gap:4px;margin-left:8px;flex-wrap:wrap}
+nav.menu a{padding:7px 12px;border-radius:9px;font-size:14px;color:#c3d3e6;transition:.2s}
+nav.menu a:hover{background:var(--panel);color:var(--glow)}
+.header-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search{display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:7px 12px;width:216px;transition:.25s}
+.search:focus-within{border-color:var(--glow);box-shadow:0 0 0 3px rgba(54,224,176,.12)}
+.search input{background:none;border:0;color:var(--text);outline:none;font-size:13.5px;width:100%}
+.btn{border:1px solid var(--line);background:var(--panel);color:var(--text);padding:9px 16px;border-radius:10px;font-size:14px;transition:.2s}
+.btn:hover{border-color:var(--glow);color:var(--glow)}
+.btn.primary{background:linear-gradient(135deg,var(--glow),var(--glow-2));border:0;color:#06121f;font-weight:700}
+.btn.primary:hover{filter:brightness(1.08);color:#06121f}
+.btn.ghost{background:transparent}
+.burger{display:none;border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:8px 11px;color:var(--text)}
+#searchTip{font-size:12.5px;color:var(--warn);margin-top:8px;display:none}
+/* 首屏 */
+.hero{padding:56px 0 64px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% 55%;height:420px;background:radial-gradient(ellipse at center,rgba(54,224,176,.16),transparent 65%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,4fr);gap:44px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,58px);font-weight:800;letter-spacing:-.5px;margin:16px 0 18px}
+.hero h1 em{font-style:normal;color:var(--glow)}
+.hero p.lead{color:#c7d6e8;font-size:16.5px;max-width:56ch}
+.hero .stats{display:flex;gap:12px;margin:28px 0 26px;flex-wrap:wrap}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:13px 18px;min-width:132px}
+.stat b{display:block;font-size:22px;color:var(--glow)}
+.stat span{font-size:12.5px;color:var(--muted)}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero-media{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px -30px rgba(0,0,0,.9)}
+.hero-media .play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,rgba(6,14,26,.05),rgba(6,14,26,.55))}
+.play-btn{width:72px;height:72px;border-radius:50%;border:2px solid rgba(255,255,255,.75);display:grid;place-items:center;background:rgba(10,20,34,.45);backdrop-filter:blur(4px);transition:.25s}
+.play-btn:hover{transform:scale(1.08);border-color:var(--glow)}
+.play-btn::after{content:"";border-left:20px solid #fff;border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:6px}
+.hero-media .badge{position:absolute;left:14px;top:14px;font-size:12px;background:rgba(6,14,26,.72);border:1px solid var(--line);padding:5px 11px;border-radius:999px;color:var(--glow)}
+.hero-media .meta{position:absolute;left:0;right:0;bottom:0;padding:16px 18px;font-size:13px;color:#dce8f6;background:linear-gradient(0deg,rgba(4,10,20,.9),transparent)}
+/* 通用卡片 */
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:rgba(54,224,176,.4)}
+.card .body{padding:18px}
+.card h3 a:hover{color:var(--glow)}
+.card p{color:var(--muted);font-size:14px;margin-top:8px}
+.card .foot{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:14px;font-size:12.5px;color:var(--muted)}
+/* 焦点 + 视频列表 */
+.focus-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,5fr);gap:28px}
+.focus-main .thumb{position:relative;aspect-ratio:16/9}
+.focus-main .thumb .play{position:absolute;inset:0;display:grid;place-items:center;background:rgba(6,14,26,.25)}
+.focus-main .body{padding:22px}
+.focus-main h3{font-size:24px}
+.vlist{display:flex;flex-direction:column;gap:12px}
+.vitem{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;align-items:start;background:var(--panel-2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;transition:.2s}
+.vitem:hover{border-color:rgba(74,168,255,.45);transform:translateX(3px)}
+.vitem .num{font-weight:800;font-size:18px;color:var(--glow-2);opacity:.7}
+.vitem h4{font-size:15.5px}
+.vitem .desc{font-size:13px;color:var(--muted);margin-top:5px}
+.vitem .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px;align-items:center;font-size:12px;color:var(--muted)}
+.vitem .actions{display:flex;gap:6px;flex-direction:column}
+.icon-btn{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:8px;padding:5px 9px;font-size:12px;transition:.2s;white-space:nowrap}
+.icon-btn:hover{color:var(--glow);border-color:var(--glow)}
+.icon-btn.on{color:var(--glow);border-color:var(--glow);background:rgba(54,224,176,.1)}
+/* 专题 */
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.topic{background:linear-gradient(160deg,var(--panel),#0e1829);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.topic .status{font-size:11.5px;color:var(--warn);letter-spacing:.5px}
+.topic ul{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-direction:column;gap:8px}
+.topic li{font-size:13.5px;color:#c3d3e6;padding-left:16px;position:relative}
+.topic li::before{content:"▸";position:absolute;left:0;color:var(--glow-2)}
+/* 关键词解析 */
+.analysis{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,40px)}
+.analysis h2{margin-bottom:8px}
+.analysis p{color:#c7d6e8;font-size:15px;margin-top:14px}
+.analysis h3{margin-top:30px;color:var(--glow)}
+.analysis h3 span{color:var(--muted);font-size:13px;font-weight:400;margin-left:8px}
+/* 作者 */
+.authors{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.author{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;gap:14px;cursor:pointer;transition:.25s}
+.author:hover{border-color:rgba(54,224,176,.45);background:var(--panel-2)}
+.avatar{width:52px;height:52px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:800;color:#06121f;font-size:19px}
+.author .info{min-width:0}
+.author .nick{font-weight:700;font-size:15.5px}
+.author .field{font-size:12.5px;color:var(--glow-2);margin-top:2px}
+.author .nums{font-size:12px;color:var(--muted);margin-top:5px}
+.author p{font-size:13px;color:var(--muted);margin-top:8px}
+/* 评价 */
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.review{background:var(--panel-2);border:1px solid var(--line);border-left:3px solid var(--glow);border-radius:12px;padding:18px}
+.review p{font-size:14px;color:#d3e0ee}
+.review .who{display:flex;align-items:center;gap:9px;margin-top:14px;font-size:12.5px;color:var(--muted)}
+.review .who .av{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;color:#06121f}
+/* FAQ */
+.faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+details summary{cursor:pointer;font-size:14.5px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";color:var(--glow);font-weight:700}
+details[open] summary::after{content:"−"}
+details p{font-size:13.5px;color:var(--muted);margin-top:11px}
+/* 动态/合作 */
+.news{display:flex;flex-direction:column;gap:12px}
+.news-item{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.news-item time{font-size:12.5px;color:var(--glow);letter-spacing:.5px}
+.news-item h3{font-size:15.5px;margin-bottom:5px}
+.news-item p{font-size:13.5px;color:var(--muted)}
+.partners{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px}
+.partner{border:1px dashed var(--line);border-radius:12px;padding:18px;text-align:center;font-size:13.5px;color:#bcd0e6;background:rgba(22,36,58,.4)}
+/* 提交区 */
+.submit-band{background:linear-gradient(120deg,rgba(54,224,176,.12),rgba(74,168,255,.12));border:1px solid rgba(54,224,176,.28);border-radius:22px;padding:clamp(24px,3.4vw,44px);display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.submit-band h2{max-width:640px}
+/* 页脚 */
+footer{border-top:1px solid var(--line);padding:52px 0 30px;background:#08101c}
+.foot-grid{display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:32px}
+.foot-grid h4{font-size:13.5px;color:#fff;margin-bottom:14px;letter-spacing:.5px}
+.foot-grid a,.foot-grid p{font-size:13px;color:var(--muted);display:block;margin-bottom:9px}
+.foot-grid a:hover{color:var(--glow)}
+.foot-bottom{margin-top:36px;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#748bab}
+/* toast/modal */
+#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--glow);color:#06121f;font-weight:700;padding:11px 22px;border-radius:999px;opacity:0;pointer-events:none;transition:.3s;z-index:200;font-size:14px}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(4,9,17,.72);backdrop-filter:blur(4px);display:none;place-items:center;z-index:150;padding:20px}
+.modal.open{display:grid}
+.modal-box{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px;max-width:460px;width:100%;position:relative}
+.modal-box h3{margin-bottom:10px}
+.modal-box p{font-size:14px;color:var(--muted)}
+.modal-box .close{position:absolute;right:14px;top:12px;background:none;border:0;color:var(--muted);font-size:22px}
+form.stack{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+form.stack input,form.stack textarea{background:var(--panel-2);border:1px solid var(--line);border-radius:10px;padding:11px 13px;color:var(--text);outline:none;font:inherit;font-size:14px}
+form.stack input:focus,form.stack textarea:focus{border-color:var(--glow)}
+#toTop{position:fixed;right:22px;bottom:24px;width:44px;height:44px;border-radius:50%;background:var(--panel);border:1px solid var(--line);color:var(--glow);font-size:18px;display:none;place-items:center;z-index:90}
+#toTop.show{display:grid}
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:30px}
+  .focus-grid{grid-template-columns:minmax(0,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  html{scroll-padding-top:150px}
+  .burger{display:block}
+  nav.menu{display:none;order:5;width:100%;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px;margin-top:6px}
+  nav.menu.open{display:flex}
+  .header-tools{flex-wrap:wrap}
+  header.main{flex-wrap:wrap}
+  .search{width:100%;order:6}
+  .vitem{grid-template-columns:minmax(0,1fr)}
+  .vitem .actions{flex-direction:row}
+  .news-item{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="wrap">
+    <div class="notice" aria-label="站内公告">
+      <span class="dot"></span>
+      <div class="track">
+        <span><b>官方发布</b>「城市切片·冬季篇」12 月 8 日上线，开放 40 个创作者联投名额</span>
+        <span><b>新增</b> twink17说uncle 创作者成长计划第二期报名通道已开启</span>
+        <span><b>更新</b> 访谈栏目《说给 uncle 听》第 26 期：年轻人在县城做纪录片</span>
+        <span><b>公告</b> 高清正版素材库新增 320 条空镜，社区成员可免费下载</span>
+        <span><b>官方发布</b>「城市切片·冬季篇」12 月 8 日上线，开放 40 个创作者联投名额</span>
+        <span><b>新增</b> twink17说uncle 创作者成长计划第二期报名通道已开启</span>
+        <span><b>更新</b> 访谈栏目《说给 uncle 听》第 26 期：年轻人在县城做纪录片</span>
+        <span><b>公告</b> 高清正版素材库新增 320 条空镜，社区成员可免费下载</span>
+      </div>
+    </div>
+    <header class="main">
+      <a class="brand" href="#top">
+        <span class="mark">T17</span>
+        <span class="name">twink17说uncle<small>VIDEO BRAND · OFFICIAL</small></span>
+      </a>
+      <nav class="menu" id="menu" aria-label="主导航">
+        <a href="#top">首页</a>
+        <a href="#videos">视频</a>
+        <a href="#topics">专题</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">口碑</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="header-tools">
+        <div class="search">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="搜索短片、创作者、专题" aria-label="站内搜索">
+        </div>
+        <button class="btn ghost" data-open="submitModal">投稿</button>
+        <button class="btn primary" data-open="joinModal">加入社区</button>
+        <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+      </div>
+      <div id="searchTip" role="status"></div>
+    </header>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- S2 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">品牌官网 · 原创视频社区</span>
+        <h1>twink17说uncle，一个把真实生活讲成故事的青年视频品牌</h1>
+        <p class="lead">
+          作为深耕青年影像领域的视频品牌，twink17说uncle 官方网站致力于为创作者搭建高品质内容生态：
+          记录真实、打磨专业、陪伴成长。我们相信，一个普通人的日常，也值得被高清正版地留存与分享。
+        </p>
+        <div class="stats">
+          <div class="stat"><b>3,860+</b><span>原创短片累计上线</span></div>
+          <div class="stat"><b>1,240 位</b><span>签约与入驻创作者</span></div>
+          <div class="stat"><b>9,700 万</b><span>社区累计播放</span></div>
+        </div>
+        <div class="cta">
+          <a class="btn primary" href="#videos">观看本期精选</a>
+          <a class="btn" href="#analysis">了解品牌理念</a>
+          <button class="btn ghost" data-open="submitModal">上传我的作品</button>
+        </div>
+      </div>
+      <figure class="hero-media" style="margin:0">
+        <svg viewBox="0 0 640 460" width="100%" role="img" aria-label="twink17说uncle品牌主视觉：夜色城市中一位年轻人手持摄像机记录街灯与人群">
+          <defs>
+            <linearGradient id="hg1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#0d2036"/><stop offset="1" stop-color="#123b4a"/>
+            </linearGradient>
+            <linearGradient id="hg2" x1="0" y1="1" x2="0" y2="0">
+              <stop offset="0" stop-color="#36e0b0" stop-opacity=".85"/><stop offset="1" stop-color="#4aa8ff" stop-opacity=".1"/>
+            </linearGradient>
+          </defs>
+          <rect width="640" height="460" fill="url(#hg1)"/>
+          <circle cx="500" cy="96" r="58" fill="#36e0b0" opacity=".16"/>
+          <circle cx="500" cy="96" r="30" fill="#9df3d9" opacity=".5"/>
+          <g opacity=".5" fill="#0a1626">
+            <rect x="20" y="250" width="70" height="210"/><rect x="100" y="200" width="58" height="260"/>
+            <rect x="520" y="230" width="80" height="230"/><rect x="440" y="270" width="64" height="190"/>
+          </g>
+          <g stroke="#2f8fb0" stroke-width="2" opacity=".5">
+            <path d="M0 330h640"/><path d="M0 372h640"/>
+          </g>
+          <g>
+            <rect x="212" y="212" width="150" height="96" rx="12" fill="#0a1626" stroke="#36e0b0" stroke-width="3"/>
+            <circle cx="287" cy="260" r="30" fill="none" stroke="#4aa8ff" stroke-width="5"/>
+            <circle cx="287" cy="260" r="12" fill="#36e0b0"/>
+            <path d="M240 308v26h94v-26" fill="none" stroke="#36e0b0" stroke-width="4"/>
+          </g>
+          <g fill="#dce8f6">
+            <circle cx="392" cy="322" r="13"/><rect x="381" y="338" width="22" height="56" rx="9"/>
+            <path d="M381 348l-30 26 6 9 30-23z" fill="#dce8f6"/>
+          </g>
+          <path d="M0 420h640v40H0z" fill="url(#hg2)"/>
+        </svg>
+        <div class="badge">原创 · 正版 · 高清</div>
+        <div class="play"><span class="play-btn" role="button" tabindex="0" aria-label="播放品牌形象片"></span></div>
+        <figcaption class="meta">品牌形象片《以 uncle 之名，讲年轻人的故事》 04:12 · 2026 冬季版</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- S3 焦点 + 视频列表 -->
+  <section class="section" id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">本期焦点</span>
+          <h2>twink17说uncle 精品内容 · 本周热门视频</h2>
+        </div>
+        <p class="sub">以一幅重点大图配合文字索引呈现，减少图片堆叠，把注意力交还给内容本身。</p>
+      </div>
+
+      <div class="focus-grid" style="margin-bottom:30px">
+        <article class="card focus-main">
+          <div class="thumb">
+            <svg viewBox="0 0 640 360" width="100%" role="img" aria-label="焦点短片封面：冬日清晨的面包房里，烘焙师正在整理刚出炉的面包">
+              <defs>
+                <linearGradient id="fg1" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#3a2418"/><stop offset="1" stop-color="#7a4a22"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="360" fill="url(#fg1)"/>
+              <rect x="0" y="250" width="640" height="110" fill="#2a1a12" opacity=".8"/>
+              <g fill="#e0a95e">
+                <ellipse cx="180" cy="238" rx="62" ry="30"/><ellipse cx="320" cy="252" rx="72" ry="26"/><ellipse cx="470" cy="236" rx="56" ry="28"/>
+              </g>
+              <g stroke="#8a5a2c" stroke-width="4" fill="none" opacity=".8">
+                <path d="M140 230q40-26 80 0"/><path d="M280 244q40-24 80 0"/><path d="M430 228q40-24 80 0"/>
+              </g>
+              <rect x="60" y="60" width="180" height="120" rx="8" fill="#f6e3c6" opacity=".16"/>
+              <circle cx="500" cy="90" r="42" fill="#ffd166" opacity=".5"/>
+              <g stroke="#c98f4b" stroke-width="3" opacity=".55">
+                <path d="M40 300h560"/><path d="M40 318h560"/>
+              </g>
+            </svg>
+            <div class="play"><span class="play-btn" role="button" tabindex="0" aria-label="播放冬日面包房短片"></span></div>
+          </div>
+          <div class="body">
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px">
+              <span class="tag">日常记录</span><span class="tag blue">美食烹饪</span>
+            </div>
+            <h3><a href="#videos">凌晨四点的面包房：一个县城烘焙师的第十一年</a></h3>
+            <p>我们跟拍了他十一天。凌晨四点开炉，六点半第一炉出炉，八点前卖完。
+              短片完整保留了他揉面时的呼吸声与烤箱的嗡鸣，没有旁白，只有真实。</p>
+            <div class="foot">
+              <span>作者：老陈的面团</span><span>·</span><span>09:36</span><span>·</span><span>128.6 万播放</span>
+              <button class="icon-btn" data-like>♡ 2.4 万</button>
+              <button class="icon-btn" data-fav>☆ 收藏</button>
+              <button class="icon-btn" data-share>分享</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="vlist">
+          <article class="vitem">
+            <span class="num">01</span>
+            <div>
+              <h4><a href="#videos">在县城拍纪录片的年轻人，一天只有三件事</a></h4>
+              <p class="desc">拍摄、吃饭、骑车回家。他用两年时间记录一条老街的消失与重建。</p>
+              <div class="row"><span class="tag">城市探索</span><span>阿树不睡</span><span>13:08</span>
+                <button class="icon-btn" data-like>♡ 9800</button>
+                <button class="icon-btn" data-fav>☆ 收藏</button>
+              </div>
+            </div>
+            <div class="actions"><button class="icon-btn" data-share>分享</button></div>
+          </article>
+          <article class="vitem">
+            <span class="num">02</span>
+            <div>
+              <h4><a href="#videos">新手也能拍出电影感？三个镜头语言实战拆解</a></h4>
+              <p class="desc">机位、轴线、呼吸节奏，把教程拆成可复制的步骤，附素材下载。</p>
+              <div class="row"><span class="tag blue">教程干货</span><span>十七帧</span><span>08:42</span>
+                <button class="icon-btn" data-like>♡ 1.6 万</button>
+                <button class="icon-btn" data-fav>☆ 收藏</button>
+              </div>
+            </div>
+            <div class="actions"><button class="icon-btn" data-share>分享</button></div>
+          </article>
+          <article class="vitem">
+            <span class="num">03</span>
+            <div>
+              <h4><a href="#videos">说给 uncle 听 26 期：我想把外婆的方言录下来</a></h4>
+              <p class="desc">一场关于方言、记忆和录音设备的访谈，访谈者与被访者都是社区成员。</p>
+              <div class="row"><span class="tag warn">人物访谈</span><span>uncle 工作室</span><span>22:15</span>
+                <button class="icon-btn" data-like>♡ 7300</button>
+                <button class="icon-btn" data-fav>☆ 收藏</button>
+              </div>
+            </div>
+            <div class="actions"><button class="icon-btn" data-share>分享</button></div>
+          </article>
+          <article class="vitem">
+            <span class="num">04</span>
+            <div>
+              <h4><a href="#videos">骑行 200 公里去看一场雪，胶片相机全程没关机</a></h4>
+              <p class="desc">冷调蓝灰的公路记录，二十卷胶片的徒步与骑行片段，配乐为现场采集。</p>
+              <div class="row"><span class="tag">户外活动</span><span>北纬四十</span><span>16:20</span>
+                <button class="icon-btn" data-like>♡ 1.1 万</button>
+                <button class="icon-btn" data-fav>☆ 收藏</button>
+              </div>
+            </div>
+            <div class="actions"><button class="icon-btn" data-share>分享</button></div>
+          </article>
+          <article class="vitem">
+            <span class="num">05</span>
+            <div>
+              <h4><a href="#videos">手作：把旧木箱改成一张能放进出租屋的书桌</a></h4>
+              <p class="desc">从测量到上蜡，全程无配音，只保留刨花声与工具碰撞声。</p>
+              <div class="row"><span class="tag blue">手作DIY</span><span>木木在日常</span><span>11:03</span>
+                <button class="icon-btn" data-like>♡ 8600</button>
+                <button class="icon-btn" data-fav>☆ 收藏</button>
+              </div>
+            </div>
+            <div class="actions"><button class="icon-btn" data-share>分享</button></div>
+          </article>
+          <article class="vitem">
+            <span class="num">06</span>
+            <div>
+              <h4><a href="#videos">深夜便利店里的城市声音采集实验</a></h4>
+              <p class="desc">把收银提示音、关东煮蒸汽声、自动门气流，剪成一段七分钟的声景。</p>
+              <div class="row"><span class="tag">治愈影像</span><span>小苏打水</span><span>07:07</span>
+                <button class="icon-btn" data-like>♡ 6400</button>
+                <button class="icon-btn" data-fav>☆ 收藏</button>
+              </div>
+            </div>
+            <div class="actions"><button class="icon-btn" data-share>分享</button></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题 -->
+  <section class="section" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">专题企划</span>
+          <h2>twink17说uncle 专题企划 · 持续运营中的三组内容实验</h2>
+        </div>
+        <p class="sub">每一组专题都由社区共创，从选题投票到上线发布，全流程对成员开放。</p>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px">
+            <h3>城市切片</h3><span class="status">更新至第 9 期</span>
+          </div>
+          <p style="color:var(--muted);font-size:14px;margin-top:10px">用 12 分钟的短片，切开一座城市最普通的一天。冬季篇开放 40 个联投名额。</p>
+          <ul>
+            <li>《早市六点半》· 老街早餐摊的一天</li>
+            <li>《末班地铁》· 收车后的三小时</li>
+            <li>《桥下》· 一群跳舞的叔叔阿姨</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px">
+            <h3>说给 uncle 听</h3><span class="status">连载中 · 第 26 期</span>
+          </div>
+          <p style="color:var(--muted);font-size:14px;margin-top:10px">品牌自有访谈栏目。不追问冲突，只记录一个人如何讲述自己的选择。</p>
+          <ul>
+            <li>《我辞掉工作去拍了两年纪录片》</li>
+            <li>《我想把外婆的方言录下来》</li>
+            <li>《在县城开一家只放老片的影院》</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px">
+            <h3>创作幕后</h3><span class="status">长期开放征稿</span>
+          </div>
+          <p style="color:var(--muted);font-size:14px;margin-top:10px">把镜头背后的失误、推翻与重来都留下来，作为社区的公共学习素材。</p>
+          <ul>
+            <li>《我们拍了三次才拍成的开场》</li>
+            <li>《预算 800 元如何完成一支短片》</li>
+            <li>《被剪掉的那二十分钟，也很好》</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 品牌解析（关键词解析 800+ 字） -->
+  <section class="section" id="analysis">
+    <div class="wrap analysis">
+      <span class="kicker">品牌理念</span>
+      <h2>为什么是「twink17说uncle」：一次关于视频品牌的深度解析</h2>
+      <p>很多第一次来到 twink17说uncle 官方网站的人会先问同一个问题：这个名字到底什么意思？在品牌内部，它更像一个持续了多年的自我提问——twink 指向那些微小、明亮、稍纵即逝的瞬间，17 是创立时团队的人数，而“说 uncle”则来自社区里一个朴素的称呼：年轻人在遇到难题时，会笑着说“问问 uncle 吧”。这三段词拼在一起，构成了我们对视频品牌的理解：把微小的瞬间认真记录下来，由一群人共同完成，并且始终保留一种可以商量、可以求助的温度。</p>
+
+      <h3>一、内容生态：从“拍给谁看”到“和谁一起拍” <span>内容方向 · 兴趣同好</span></h3>
+      <p>过去几年，短视频的供给极大丰富，但同质化的表达也在增加。twink17说uncle 从创立之初就选择了一条稍慢的路：每一支上线的短片都要经过选题会、粗剪看片会与上线复盘三道流程，创作者需要回答的不是“这条能不能爆”，而是“它记录了谁的哪一天”。我们的内容生态里，日常记录、教程干货、人物访谈、户外活动是四个长期方向，其中教程类内容全部由社区成员投稿后被制作组二次打磨，保证可复制的实操细节，而不是只展示结果。也正因为这种坚持，平台逐渐积累起一群愿意反复回访的用户，他们把这里当作一个可以慢慢看的频道，而不是刷完即走的货架。</p>
+
+      <h3>二、创作者支持：把成长拆成可量化的台阶 <span>内容方向 · 创作幕后</span></h3>
+      <p>作为一家持续运营的视频品牌，我们对创作者的支持不只是一句口号。入驻第一年，创作者可以获得三轮免费的剪辑诊断，诊断记录会逐条写入个人档案；第二年可以申请设备借用与拍摄场地补贴；第三年则进入“uncle 圆桌”，参与年度选题的投票与决策。目前已有 1,240 位创作者在平台发布过至少一支作品，其中 210 位完成了从手机拍摄到独立完成全流程的转变。我们更愿意把这种陪伴称为“台阶式成长”：每一级都不高，但看得见，踩得稳。这套机制也让我们在行业观察层面获得了一个珍贵的样本——当创作者不必焦虑于流量时，他们反而更愿意拍真实的人和事。</p>
+
+      <h3>三、品质与口碑：正版、高清与可追溯 <span>内容方向 · 经验分享</span></h3>
+      <p>品质是品牌信誉的底座。twink17说uncle 的所有上线内容均使用正版授权音乐与素材，页面内提供的高清片段可追溯到具体的授权批次；社区成员上传作品时，系统会自动检测背景音乐版权并给出替代建议。我们不回避这项工作的成本，但认为它值得——一支短片可能会被创作者放进毕业作品集、婚礼开场、甚至是家人的纪念视频，如果素材来源不明，这份记忆就会存在隐患。得益于这种近乎固执的做法，平台在用户评价中长期保持着“看得放心”的口碑，也吸引了多家文化机构与本地品牌展开合作，共同发起面向年轻人的影像挑战赛。</p>
+
+      <h3>四、社区与责任：让影响力落到具体的人身上 <span>内容方向 · 在地文化</span></h3>
+      <p>社区不是评论区，而是一套可被感知的关系。我们在每支短片的页面下方保留了“给创作者的一句话”入口，所有留言由人工审核后展示；每月举办一次线上看片会，创作者会亲自回答提问。社会责任层面，平台连续三年参与县域影像记录计划，为地方文化馆提供免费的拍摄与归档支持，把正在消失的方言、手艺和节庆以高清影像的形式保存下来。对 twink17说uncle 而言，视频品牌的价值不在于制造多少话题，而在于多年以后，当有人想看看 2026 年的普通人怎么生活时，还能在这里找到可信、真实、温暖的记录。</p>
+      <p>如果你也认同这种节奏，欢迎从观看一支短片开始，再试着拍下属于你的那一天。我们的投稿入口长期开放，企业合作与内容授权也可通过页脚联系方式与我们取得联系。</p>
+    </div>
+  </section>
+
+  <!-- S5 作者矩阵 -->
+  <section class="section" id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">创作者矩阵</span>
+          <h2>twink17说uncle 社区创作者 · 让专业被看见</h2>
+        </div>
+        <p class="sub">点击任意创作者卡片可查看简介弹窗，了解他们的擅长领域与代表作品。</p>
+      </div>
+      <div class="authors" id="authorGrid">
+        <article class="author" tabindex="0" data-author="老陈的面团" data-field="美食烹饪 / 日常记录" data-works="86 支" data-fans="21.4 万" data-bio="县城烘焙师，做了十一年面包。用固定机位记录开炉、发酵与出炉的完整过程，画面克制，声音完整保留。他说拍摄是为了让自己记住每一天的手感。">
+          <div class="avatar" style="background:linear-gradient(135deg,#e0a95e,#c9743a)">陈</div>
+          <div class="info">
+            <div class="nick">老陈的面团</div>
+            <div class="field">美食烹饪 · 日常记录</div>
+            <div class="nums">86 支作品 · 21.4 万粉丝</div>
+            <p>县城烘焙师，做了十一年面包，用固定机位记录开炉与出炉的完整过程。</p>
+          </div>
+        </article>
+        <article class="author" tabindex="0" data-author="十七帧" data-field="教程干货 / 科技前沿" data-works="112 支" data-fans="34.7 万" data-bio="影视后期出身，擅长把复杂的镜头语言拆成三步以内可执行的动作。教程附带可下载的工程文件与素材包，被多所高校影视社团用作学习资料。">
+          <div class="avatar" style="background:linear-gradient(135deg,#4aa8ff,#2a6bd8)">十</div>
+          <div class="info">
+            <div class="nick">十七帧</div>
+            <div class="field">教程干货 · 科技前沿</div>
+            <div class="nums">112 支作品 · 34.7 万粉丝</div>
+            <p>影视后期出身，擅长把镜头语言拆成三步以内可执行的动作，并附工程文件。</p>
+          </div>
+        </article>
+        <article class="author" tabindex="0" data-author="阿树不睡" data-field="城市探索 / 在地文化" data-works="64 支" data-fans="18.2 万" data-bio="在县城拍纪录片的年轻人，用两年时间记录一条老街的消失与重建。作品多采用长镜头与现场声，很少使用配乐，被认为具有强烈的在地质感。">
+          <div class="avatar" style="background:linear-gradient(135deg,#36e0b0,#1e9c86)">树</div>
+          <div class="info">
+            <div class="nick">阿树不睡</div>
+            <div class="field">城市探索 · 在地文化</div>
+            <div class="nums">64 支作品 · 18.2 万粉丝</div>
+            <p>在县城拍纪录片的年轻人，用两年记录一条老街的消失与重建。</p>
+          </div>
+        </article>
+        <article class="author" tabindex="0" data-author="北纬四十" data-field="户外活动 / 旅行见闻" data-works="47 支" data-fans="12.9 万" data-bio="骑行与徒步爱好者，习惯带着胶片相机和录音笔上路。作品以冷调蓝灰为主，强调现场声与天气变化的细节，曾完成 200 公里骑行短片计划。">
+          <div class="avatar" style="background:linear-gradient(135deg,#7bb8e8,#3b6f9c)">北</div>
+          <div class="info">
+            <div class="nick">北纬四十</div>
+            <div class="field">户外活动 · 旅行见闻</div>
+            <div class="nums">47 支作品 · 12.9 万粉丝</div>
+            <p>骑行与徒步爱好者，习惯带胶片相机和录音笔上路，强调现场声与天气细节。</p>
+          </div>
+        </article>
+        <article class="author" tabindex="0" data-author="小苏打水" data-field="治愈影像 / 音乐现场" data-works="73 支" data-fans="26.3 万" data-bio="声音设计专业毕业，专注于城市声景采集。她的短片往往没有出镜者，只有便利店、地铁和雨棚的声音，被社区成员称为“可以闭眼看的影像”。">
+          <div class="avatar" style="background:linear-gradient(135deg,#d9b7f2,#8f6bd8)">苏</div>
+          <div class="info">
+            <div class="nick">小苏打水</div>
+            <div class="field">治愈影像 · 音乐现场</div>
+            <div class="nums">73 支作品 · 26.3 万粉丝</div>
+            <p>声音设计专业毕业，专注城市声景采集，作品常被称作“可以闭眼看的影像”。</p>
+          </div>
+        </article>
+        <article class="author" tabindex="0" data-author="木木在日常" data-field="手作DIY / 家居收纳" data-works="58 支" data-fans="15.6 万" data-bio="出租屋改造博主，擅长用旧物改出实用家具。视频全程无配音，只保留刨花声和工具碰撞声，她的收纳系列短片被大量租房青年收藏。">
+          <div class="avatar" style="background:linear-gradient(135deg,#e8c07b,#a4783c)">木</div>
+          <div class="info">
+            <div class="nick">木木在日常</div>
+            <div class="field">手作DIY · 家居收纳</div>
+            <div class="nums">58 支作品 · 15.6 万粉丝</div>
+            <p>出租屋改造博主，擅长用旧物改出实用家具，视频无配音，只保留现场声。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 评价 -->
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">口碑</span>
+          <h2>用户如何评价 twink17说uncle 的原创正版内容</h2>
+        </div>
+        <p class="sub">来自社区成员、合作机构与创作者的多元反馈，按真实发布顺序整理。</p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <p>“第一次在这里看完一支 22 分钟的访谈没有快进。剪辑很克制，没有人为了煽情加背景音乐，这点特别难得。”</p>
+          <div class="who"><span class="av" style="background:#36e0b0">林</span>林予安 · 社区成员</div>
+        </article>
+        <article class="review">
+          <p>“作为影视社团的带队老师，我几乎把教程区的短片都放进了课堂。工程文件能下载，学生照着做就能出片。”</p>
+          <div class="who"><span class="av" style="background:#4aa8ff">周</span>周老师 · 高校影视社团</div>
+        </article>
+        <article class="review">
+          <p>“投了三次稿才过。编辑给的修改意见很具体，连第几分几秒的镜头太长都标出来了，虽然折腾但确实学到东西。”</p>
+          <div class="who"><span class="av" style="background:#ffd166">阿</span>阿树不睡 · 入驻创作者</div>
+        </article>
+        <article class="review">
+          <p>“内容质量不错，就是有些深度专题更新有点慢，等冬季篇等了一个月。”</p>
+          <div class="who"><span class="av" style="background:#d9b7f2">K</span>Kevin_Z · 社区成员</div>
+        </article>
+        <article class="review">
+          <p>“我们文化馆的方言记录项目就是跟他们合作的。拍摄团队非常专业，素材归档规范，后续检索也方便很多。”</p>
+          <div class="who"><span class="av" style="background:#7bb8e8">陈</span>陈主任 · 县域文化馆</div>
+        </article>
+        <article class="review">
+          <p>“页面没有乱七八糟的弹窗，找片单很方便。希望以后能加一个按拍摄设备筛选的功能。”</p>
+          <div class="who"><span class="av" style="background:#e0a95e">小</span>小满 · 社区成员</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 企业动态 -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">企业动态</span>
+          <h2>twink17说uncle 官方发布 · 近期品牌资讯</h2>
+        </div>
+        <p class="sub">品牌活动、内容更新与合作进展，均在本页官方同步。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time>2026.11.28</time>
+          <div><h3>创作者成长计划第二期开放报名</h3>
+          <p>面向入驻不满一年的创作者，提供三轮剪辑诊断与设备借用补贴，报名截止至 12 月 20 日。</p></div>
+        </article>
+        <article class="news-item">
+          <time>2026.11.19</time>
+          <div><h3>高清正版素材库扩容 320 条空镜</h3>
+          <p>新增城市夜景、雪景与自然光空镜，全部完成授权核验，社区成员可免费下载使用。</p></div>
+        </article>
+        <article class="news-item">
+          <time>2026.11.06</time>
+          <div><h3>与三家地方文化馆达成影像归档合作</h3>
+          <p>合作将以方言访谈与传统手艺记录为主，成果将在平台专题页长期展示。</p></div>
+        </article>
+        <article class="news-item">
+          <time>2026.10.22</time>
+          <div><h3>「城市切片·秋季篇」收官，共上线 36 支短片</h3>
+          <p>本期联投创作者 58 人，累计播放 2,140 万，冬季篇将于 12 月 8 日启动。</p></div>
+        </article>
+      </div>
+      <div style="margin-top:34px">
+        <h3 style="margin-bottom:16px;color:var(--glow)">合作品牌与伙伴</h3>
+        <div class="partners">
+          <div class="partner">县域文化馆联盟</div>
+          <div class="partner">拾光胶片社</div>
+          <div class="partner">本地书店「野草」</div>
+          <div class="partner">青年影像协会</div>
+          <div class="partner">声音采集实验室</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">帮助中心</span>
+          <h2>关于 twink17说uncle 官网的常见问题</h2>
+        </div>
+        <p class="sub">点击问题展开答案，如仍有疑问可通过页脚邮箱联系官方团队。</p>
+      </div>
+      <div class="faq">
+        <details open><summary>如何向 twink17说uncle 投稿？</summary><p>点击页头“投稿”按钮或文末“立即投稿”，填写作品链接与简介。初审一般在 5 个工作日内回复，通过后进入剪辑诊断环节。</p></details>
+        <details><summary>平台上的素材可以商用吗？</summary><p>站内标注“正版可用”的素材仅限社区成员在非商业作品中免费使用；商业用途请在页脚邮箱提交授权申请，我们会提供对应的授权文件。</p></details>
+        <details><summary>我的作品会被二次剪辑吗？</summary><p>不会。除创作者本人书面同意外，平台仅做上线前的技术规格调整（如音量标准化），不改变叙事结构与内容表达。</p></details>
+        <details><summary>创作者成长计划需要缴费吗？</summary><p>不需要。该计划完全免费，名额按报名顺序与作品完成度综合筛选，入选结果会在企业动态中公布。</p></details>
+        <details><summary>如何参加「城市切片」专题联投？</summary><p>在专题页查看当期命题后，通过投稿入口提交企划书即可，联投名额有限，冬季篇共开放 40 个。</p></details>
+        <details><summary>可以在平台上找到以往的高清短片下载吗？</summary><p>已获授权的创作者可以在个人中心下载自己的原始成片；观众端提供在线高清观看，不提供整片下载。</p></details>
+        <details><summary>平台对未成年人创作者有什么保护？</summary><p>未满 18 周岁的创作者需监护人共同签署授权，平台不展示其个人联系方式，并限制私信功能。</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿/联系 -->
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="submit-band">
+        <div>
+          <span class="kicker">社区共建</span>
+          <h2>把你的一支短片，交给一群认真看的人</h2>
+          <p style="color:#c7d6e8;margin-top:10px;max-width:56ch">投稿、企业合作、内容授权与线下看片会报名，均可从这里开始。我们更愿意先看完作品，再谈其他。</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button class="btn primary" data-open="submitModal">立即投稿</button>
+          <button class="btn" data-open="joinModal">加入社区</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand" style="margin-bottom:14px">
+          <span class="mark">T17</span>
+          <span class="name">twink17说uncle<small>VIDEO BRAND · OFFICIAL</small></span>
+        </div>
+        <p>twink17说uncle 官方网站 | 深耕青年影像领域的原创视频品牌，以真实、专业、持续运营的内容生态陪伴创作者成长。</p>
+        <p>合作邮箱：hello@twink17.example</p>
+      </div>
+      <div>
+        <h4>浏览</h4>
+        <a href="#videos">热门视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">用户口碑</a>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <a href="#join">作品投稿</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助中心</a>
+        <a href="#analysis">品牌理念</a>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <a href="#top">品牌介绍</a>
+        <a href="#topics">内容生态</a>
+        <a href="#faq">授权说明</a>
+        <a href="#join">企业合作</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 twink17说uncle 官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：影ICP备 2026-0117 号 · 内容均为原创正版，转载请联系授权</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="authorModal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="amTitle">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <span class="kicker">创作者档案</span>
+    <h3 id="amTitle">创作者</h3>
+    <p id="amField" style="color:var(--glow);margin-top:6px"></p>
+    <p id="amBio" style="margin-top:12px"></p>
+    <p id="amNums" style="margin-top:12px;color:var(--warn)"></p>
+  </div>
+</div>
+
+<div class="modal" id="submitModal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="smTitle">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="smTitle">投稿到 twink17说uncle</h3>
+    <p>请填写作品基本信息，初审结果将在 5 个工作日内通过邮件回复。</p>
+    <form class="stack" id="submitForm">
+      <input type="text" placeholder="创作者昵称" required>
+      <input type="text" placeholder="作品标题" required>
+      <input type="url" placeholder="作品链接（可选）">
+      <textarea rows="3" placeholder="一句话介绍这支短片"></textarea>
+      <button class="btn primary" type="submit">提交作品</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="joinModal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="jmTitle">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="jmTitle">加入 twink17说uncle 社区</h3>
+    <p>留下邮箱，即可收到每月看片会邀请与创作者成长计划的最新通知。</p>
+    <form class="stack" id="joinForm">
+      <input type="text" placeholder="你的称呼" required>
+      <input type="email" placeholder="邮箱地址" required>
+      <button class="btn primary" type="submit">完成订阅</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){ menu.classList.remove('open'); burger.setAttribute('aria-expanded','false'); });
+  });
+
+  /* 搜索提示 */
+  var input = document.getElementById('searchInput');
+  var tip = document.getElementById('searchTip');
+  var pool = ['城市切片','说给 uncle 听','面包房','镜头语言','声景','方言','手作','骑行','访谈','创作幕后'];
+  input.addEventListener('input', function(){
+    var v = input.value.trim();
+    if(!v){ tip.style.display='none'; return; }
+    var hit = pool.filter(function(k){ return k.indexOf(v) > -1; });
+    tip.style.display = 'block';
+    tip.textContent = hit.length ? ('找到相关方向：' + hit.slice(0,4).join('、') + '，按回车查看精选') : '暂未匹配到内容，试试「访谈」「城市」「教程」';
+  });
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      if(input.value.trim()){
+        showToast('已按“' + input.value.trim() + '”为你筛选内容');
+        document.getElementById('videos').scrollIntoView({behavior:'smooth'});
+      }
+    }
+  });
+
+  /* 点赞、收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    var base = btn.textContent.trim();
+    var on = false;
+    btn.addEventListener('click', function(){
+      on = !on;
+      var num = base.replace('♡','').trim();
+      btn.classList.toggle('on', on);
+      btn.textContent = (on ? '♥ ' : '♡ ') + num;
+      showToast(on ? '已点赞，感谢支持原创' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    var on = false;
+    btn.addEventListener('click', function(){
+      on = !on;
+      btn.classList.toggle('on', on);
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 分享：复制链接 */
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href.split('#')[0];
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可分享给朋友'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+      } else {
+        showToast('链接已准备好，可手动复制地址栏分享');
+      }
+    });
+  });
+
+  /* 弹窗系统 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(!m) return;
+    m.classList.add('open');
+    m.setAttribute('aria-hidden','false');
+  }
+  function closeModal(m){
+    m.classList.remove('open');
+    m.setAttribute('aria-hidden','true');
+  }
+  document.querySelectorAll('[data-open]').forEach(function(b){
+    b.addEventListener('click', function(){ openModal(b.getAttribute('data-open')); });
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) closeModal(m);
+    });
+    m.querySelectorAll('[data-close]').forEach(function(c){
+      c.addEventListener('click', function(){ closeModal(m); });
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ document.querySelectorAll('.modal.open').forEach(closeModal); }
+  });
+
+  /* 作者弹窗 */
+  document.querySelectorAll('[data-author]').forEach(function(card){
+    function open(){
+      document.getElementById('amTitle').textContent = card.getAttribute('data-author');
+      document.getElementById('amField').textContent = card.getAttribute('data-field');
+      document.getElementById('amBio').textContent = card.getAttribute('data-bio');
+      document.getElementById('amNums').textContent = card.getAttribute('data-works') + ' · ' + card.getAttribute('data-fans') + ' 粉丝';
+      openModal('authorModal');
+    }
+    card.addEventListener('click', open);
+    card.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); open(); } });
+  });
+
+  /* 表单 */
+  var submitForm = document.getElementById('submitForm');
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(document.getElementById('submitModal'));
+    submitForm.reset();
+    showToast('作品已提交，等待初审反馈');
+  });
+  var joinForm = document.getElementById('joinForm');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(document.getElementById('joinModal'));
+    joinForm.reset();
+    showToast('订阅成功，看片会邀请将发送至邮箱');
+  });
+
+  /* 播放按钮提示 */
+  document.querySelectorAll('.play-btn').forEach(function(p){
+    p.addEventListener('click', function(){ showToast('高清正片即将上线，请关注官方发布'); });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+
+</body>
+          </html>
